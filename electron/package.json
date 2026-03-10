@@ -5,7 +5,8 @@
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "npx electron-builder"
+    "build": "electron-builder",
+    "publish": "electron-builder -p always"
   },
   "author": "",
   "license": "MIT",
@@ -16,6 +17,7 @@
   "dependencies": {
     "chart.js": "^4.4.0",
     "chartjs-plugin-datalabels": "^2.2.0",
+    "electron-updater": "^6.8.3",
     "jspdf": "^2.5.2",
     "pptxgenjs": "^3.12.0",
     "xlsx": "^0.18.5"
@@ -25,6 +27,11 @@
     "productName": "Personel Mesai Analiz",
     "win": {
       "target": "nsis"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "zeynepvrl",
+      "repo": "ikApp"
     }
   }
 }
